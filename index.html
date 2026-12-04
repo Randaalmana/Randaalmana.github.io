@@ -1,0 +1,521 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Randa Alqahtani | رندا القحطاني</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: هادئ ومرتب، بروح بورتفوليو المطورين العصري
+   IDEA: نسخة فاتحة من موقع مطوّرة: نقاط ملونة متناثرة، سحابة مهارات، مشروع على شاشة لابتوب، كولاج أعمال
+   PICTURE: نقاط خضراء وبرتقالية وزرقاء حول التحية؛ لقطة EcoPort داخل لابتوب
+   COLOUR+TYPE: أبيض، حبر #111827، أخضر #0e9f6e مميز؛ IBM Plex Sans Arabic / Poppins
+   LAYOUT: أقسام بعنوان جانبي، أزرار بحدود مربعة، أشرطة رمادية فاتحة متناوبة */
+:root{color-scheme:light;--bg:#fff;--ink:#111827;--txt:#374151;--mute:#6b7280;--acc:#0b2a5b;--acc2:#e8eef8;--navy:#0b1f3a;--soft:#f5f7f9;--line:#e5e7eb}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.75 "IBM Plex Sans Arabic",system-ui,sans-serif;overflow-x:clip}
+html[lang=en] body{font-family:Poppins,system-ui,sans-serif;font-size:15.5px;line-height:1.7}
+h1,h2,h3{line-height:1.25;text-wrap:balance;margin:0}
+a{color:inherit}
+.wrap{max-width:1160px;margin:0 auto;padding:0 max(5vw,16px)}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
+.ac{color:var(--acc)}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:0 26px;border:1.5px solid var(--acc);color:var(--ink);background:#fff;text-decoration:none;font-weight:600;font-size:15px;cursor:pointer;font-family:inherit;transition:background .2s,color .2s}
+.btn:hover,.btn.p{background:var(--acc);color:#fff}
+.btn.p:hover{background:#071a3a}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.top{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;gap:12px;min-height:66px}
+.nav{display:flex;gap:6px;flex-wrap:wrap;flex:1}
+.nav a{text-decoration:none;padding:9px 14px;color:var(--txt);font-size:15.5px;font-weight:500;position:relative}
+.nav a:hover,.nav a.on{color:var(--acc)}
+.nav a.on::after{content:"";position:absolute;inset-inline:14px;bottom:2px;height:2px;background:var(--acc)}
+.lang{min-height:40px;padding:0 18px;border:1.5px solid var(--ink);background:#fff;color:var(--ink);font:600 14px Poppins,sans-serif;cursor:pointer;margin-inline-start:auto}
+.lang:hover{background:var(--ink);color:#fff}
+@media(max-width:800px){.nav{display:none}}
+</style>
+<header class="top"><div class="wrap"><nav class="nav" id="nav"></nav><button class="lang" id="lang" type="button" aria-label="Switch language">English</button></div></header>
+
+<style>
+.hero{position:relative;overflow:hidden;min-height:min(86vh,720px);display:flex;align-items:center;padding:56px 0}
+.dots{position:absolute;inset:0;pointer-events:none}
+.dots i{position:absolute;border-radius:50%;opacity:.7;animation:tw 4s ease-in-out infinite}
+@keyframes tw{50%{opacity:.25}}
+@media(max-width:700px){.dots i{opacity:.3;animation:none}}
+.hi{position:relative;max-width:760px}
+.hi h1{font-size:clamp(40px,6vw,68px);font-weight:700;line-height:1.18}
+.hi h1 span{display:block}
+.fields{display:flex;flex-wrap:wrap;gap:6px 0;margin:22px 0 0;color:var(--txt);font-weight:500;font-size:16.5px}
+.fields span:not(:last-child)::after{content:"·";margin:0 10px;color:var(--acc);font-weight:700}
+.lead{color:var(--mute);max-width:60ch;margin:16px 0 30px}
+.row{display:flex;flex-wrap:wrap;gap:14px;align-items:center}
+.soc{display:flex;gap:10px;margin-inline-start:8px}
+.soc a,.soc span{width:46px;height:46px;display:grid;place-items:center;border:1px solid var(--line);background:#fff}
+.soc a:hover{border-color:var(--acc)}
+.soc span{opacity:.4}
+.soc svg{width:19px;height:19px;stroke:var(--ink);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+</style>
+<section class="hero" id="home"><div class="dots" id="dots" hidden></div><div class="wrap" style="width:100%"><div class="hi">
+  <h1><span><span id="h-1"></span> <span id="h-2"></span> <span id="h-name"></span></span><span id="h-job" hidden></span></h1>
+  <p class="lead" id="h-lead"></p>
+  <div class="row"><a class="btn p" href="#showcase" id="b-work"></a></div>
+  <div hidden><a id="b-contact"></a><div id="soc"></div><div id="fields"></div></div>
+</div></div></section>
+
+<style>
+.band{padding:clamp(56px,8vw,110px) 0}
+.band.alt{background:var(--soft)}
+.split{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(28px,5vw,72px);align-items:center}
+.ttl h2{font-size:clamp(28px,3.4vw,40px);font-weight:600}
+.ttl p{color:var(--mute);margin:14px 0 0;max-width:42ch}
+.cloud{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:6px 20px;padding:10px;font-family:Poppins,sans-serif;direction:ltr}
+.cloud span{color:var(--ink);line-height:1.2;transition:color .2s}
+.cloud span:hover{color:var(--acc)}
+@media(max-width:820px){.split{grid-template-columns:1fr}}
+</style>
+<section class="band alt" id="about"><div class="wrap">
+  <div class="sh"><div><h2 id="ab-h"></h2></div></div>
+  <p class="about-p" id="ab-p"></p>
+</div></section>
+
+<section class="band" id="skills"><div class="wrap">
+  <div class="ttl"><h2 id="sk-h"></h2><p id="sk-p"></p></div>
+  <div class="sset" id="sset"></div>
+</div></section>
+
+<style>
+.sh{display:flex;align-items:baseline;gap:18px;flex-wrap:wrap;margin-bottom:clamp(26px,4vw,44px)}
+.sh h2{font-size:clamp(28px,3.4vw,40px);font-weight:600}
+.tl{display:grid;gap:16px}
+.ti{background:#fff;border:1px solid var(--line);padding:22px 24px;display:grid;grid-template-columns:130px minmax(0,1fr);gap:22px;align-items:start}
+.lg{width:130px;height:84px;border:1px solid var(--line);display:grid;place-items:center;padding:8px;background:#fff}
+.lg img{display:block;max-width:100%;max-height:66px}
+.lg svg{width:30px;height:30px;stroke:var(--acc);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.ti h3{font-size:18.5px;font-weight:600}
+.meta{color:var(--mute);font-size:14px;margin-top:2px}
+.now{display:inline-block;background:var(--acc2);color:var(--acc);font-size:12.5px;font-weight:600;padding:2px 12px;margin-bottom:8px}
+ul.pts{margin:10px 0 0;padding-inline-start:20px;color:var(--txt);font-size:15.5px}
+ul.pts li{margin-bottom:4px}ul.pts li::marker{color:var(--acc)}
+@media(max-width:600px){.ti{grid-template-columns:1fr}}
+</style>
+<section class="band alt" id="exp"><div class="wrap">
+  <div class="sh"><div><small class="kick" data-k="exp"></small><h2 id="exp-h"></h2></div></div>
+  <div class="tl" id="exp-b"></div>
+</div></section>
+
+<style>
+.gp{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(28px,5vw,72px);align-items:center}
+.laptop{position:relative}
+.scr{background:#1f2937;border-radius:16px 16px 0 0;padding:12px 12px 14px;box-shadow:0 30px 60px rgba(17,24,39,.18)}
+.scr img{display:block;width:100%;border-radius:4px}
+.base{height:16px;background:linear-gradient(#e5e7eb,#cbd0d6);border-radius:0 0 14px 14px;margin:0 -5%;position:relative}
+.base::after{content:"";position:absolute;top:0;left:50%;width:18%;height:6px;transform:translateX(-50%);background:#b6bcc4;border-radius:0 0 8px 8px}
+.feat{display:grid;gap:30px}
+.feat h3{font-size:18px;font-weight:600}
+.feat p{color:var(--mute);margin:6px 0 0;font-size:15.5px}
+.gp-info{margin-top:clamp(36px,5vw,56px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px;border-top:1px solid var(--line);padding-top:28px}
+.gp-info h4{margin:0;color:var(--acc);font-size:15px}
+.gp-info p{color:var(--txt);margin:0}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.chips span{border:1px solid var(--line);background:#fff;padding:3px 12px;font:500 13.5px Poppins,sans-serif;color:var(--txt);direction:ltr}
+.gal{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:28px}
+@media(max-width:860px){.gp,.gp-info{grid-template-columns:1fr}}
+@media(max-width:600px){.gal{grid-template-columns:1fr}}
+</style>
+<section class="band" id="grad"><div class="wrap">
+  <div class="sh"><div><small class="kick" data-k="grad"></small><h2 id="grad-h"></h2></div></div>
+  <div class="gp">
+    <div class="laptop"><div class="scr"><img src="img/dashboard.jpg" alt="EcoPort dashboard"></div><div class="base"></div></div>
+    <div><div class="now" id="gp-tag"></div><h3 id="gp-title" style="font-size:clamp(21px,2.3vw,26px);font-weight:600;margin-bottom:12px"></h3><p id="gp-rep" style="margin:0 0 26px;color:var(--acc);font-weight:600;font-size:15px"></p><div class="feat" id="feat"></div></div>
+  </div>
+  <div class="gp-info" id="gp-info"></div>
+  <div class="gal" id="gp-gal"></div>
+</div></section>
+
+<style>
+.show{margin-bottom:clamp(20px,3vw,32px)}
+.show h2{font-size:clamp(28px,3.4vw,40px);font-weight:600}
+.show p{color:var(--mute);margin:14px 0 0}
+.collage{position:relative;aspect-ratio:16/11}
+.collage figure{position:absolute;margin:0;background:#fff;padding:6px;border:1px solid var(--line);box-shadow:0 18px 40px rgba(17,24,39,.14)}
+.collage img{display:block;width:100%;height:100%;object-fit:cover;object-position:top}
+.collage figure:nth-child(1){top:0;inset-inline-start:2%;width:46%;height:46%}
+.collage figure:nth-child(2){top:6%;inset-inline-end:0;width:38%;height:52%}
+.collage figure:nth-child(3){bottom:2%;inset-inline-start:10%;width:40%;height:44%}
+.collage figure:nth-child(4){bottom:0;inset-inline-end:6%;width:44%;height:36%}
+.tabs{display:flex;flex-wrap:wrap;border-bottom:1px solid var(--line);margin-bottom:28px}
+.tab{border:0;background:none;padding:14px 22px;font:600 15px inherit;font-family:inherit;color:var(--mute);cursor:pointer;border-bottom:2px solid transparent;margin-bottom:-1px;min-height:52px}
+.tab[aria-selected=true]{color:var(--acc);border-bottom-color:var(--acc)}
+.tab:hover{color:var(--ink)}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:20px}
+.card{background:#fff;border:1px solid var(--line);display:flex;flex-direction:column;transition:border-color .2s,transform .2s}
+.card:hover{border-color:var(--acc);transform:translateY(-3px)}
+.frame{display:block;width:100%;border:0;border-bottom:1px solid var(--line);cursor:zoom-in;background:var(--soft);padding:16px}
+.frame img{display:block;width:100%;aspect-ratio:4/3;object-fit:contain;background:#fff;border:1px solid #d9dee4;padding:6px;box-shadow:0 8px 20px rgba(17,24,39,.08)}
+.frame.cv{cursor:default;aspect-ratio:auto;display:grid;place-items:center;background:var(--acc2)}
+.frame.cv div{width:100%;aspect-ratio:4/3;display:grid;place-items:center}
+.frame.cv svg{width:56px;height:56px;stroke:var(--acc);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+.cb{padding:18px 20px 20px;display:flex;flex-direction:column;flex:1}
+.cb h3{font-size:17.5px;font-weight:600}
+.cb p{color:var(--txt);font-size:15px;margin:8px 0 0;flex:1}
+.cf{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:16px}
+.tagl{font-size:13px;color:var(--acc);font-weight:600}
+.more{border:1px solid var(--acc);background:#fff;min-height:40px;padding:0 16px;font:600 14px inherit;font-family:inherit;color:var(--ink);cursor:pointer}
+.more:hover{background:var(--acc);color:#fff}
+.badge{display:inline-block;align-self:flex-start;background:var(--ink);color:#fff;font-size:12px;font-weight:600;padding:2px 10px;margin-bottom:8px}
+.badge.lt{background:var(--acc2);color:var(--acc)}
+.ver{margin-top:12px;font-weight:600;font-size:14px;color:var(--acc);text-decoration:none}
+@media(max-width:820px){.show{grid-template-columns:1fr}.collage{aspect-ratio:auto;display:grid;grid-template-columns:1fr 1fr;gap:10px}.collage figure{position:static;width:auto!important;height:auto!important}.collage img{aspect-ratio:4/3}}
+</style>
+<section class="band alt" id="showcase"><div class="wrap">
+  <div class="show">
+    <div><small class="kick" data-k="showcase"></small><h2 id="sc-h"></h2></div>
+  </div>
+  <div class="tabs" role="tablist" id="tabs"></div>
+  <div id="panel" role="tabpanel"></div>
+</div></section>
+
+<style>
+.cta{display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap}
+.cta h2{font-size:clamp(32px,4.4vw,52px);font-weight:700;line-height:1.15}
+.ct{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px;margin-top:clamp(32px,5vw,52px)}
+.cc{border:1px solid var(--line);background:#fff;padding:20px;display:flex;gap:14px;align-items:center}
+.cc .ic{width:46px;height:46px;flex:none;display:grid;place-items:center;background:var(--acc2)}
+.cc .ic svg{width:21px;height:21px;stroke:var(--acc);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.cc small{display:block;color:var(--mute);font-size:13px}
+.cc b{display:block;font-size:14.5px;overflow-wrap:break-word;direction:ltr;text-align:start}
+.cc .ph{color:var(--mute);font-weight:400;direction:inherit}
+.copy{margin-inline-start:auto;border:1px solid var(--line);background:#fff;min-height:36px;padding:0 10px;font:600 13px inherit;font-family:inherit;cursor:pointer}
+footer{border-top:1px solid var(--line);padding:24px;text-align:center;color:var(--mute);font-size:14px}
+</style>
+<section class="band" id="contact"><div class="wrap">
+  <div class="sh"><div><h2 id="cta-h"></h2></div></div>
+  <form class="cform" id="cform" novalidate>
+    <label class="vh" for="f-name-in" id="l-name"></label><input id="f-name-in" type="text" autocomplete="name">
+    <label class="vh" for="f-msg" id="l-msg"></label><textarea id="f-msg" rows="4"></textarea>
+    <div class="fend"><a class="btn p" id="f-send" href="mailto:randaalmanie@gmail.com"></a></div>
+  </form>
+  <div class="ct" id="links"></div>
+</div></section>
+<footer>© <span id="y"></span> <span id="f-name"></span></footer>
+
+<style>
+dialog{border:0;padding:0;max-width:min(880px,94vw);width:100%;box-shadow:0 40px 100px rgba(17,24,39,.3);color:var(--ink)}
+dialog::backdrop{background:rgba(17,24,39,.45)}
+.dh{display:flex;justify-content:space-between;gap:12px;align-items:flex-start;padding:24px 26px 0}
+.dh h3{font-size:22px;font-weight:600}
+.x{flex:none;width:44px;height:44px;border:1px solid var(--line);background:#fff;font-size:20px;cursor:pointer}
+.db{padding:8px 26px 26px}.db p{color:var(--txt)}
+.dg{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin-top:18px}
+.dg figure{margin:0}
+.dg figcaption{font-size:13px;color:var(--mute);text-align:center;margin-top:6px}
+.zoom{display:block;width:100%;border:0;padding:12px;background:var(--soft);cursor:zoom-in}
+.zoom img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:contain;background:#fff;border:1px solid #d9dee4;padding:5px}
+img.big{display:block;width:100%;max-height:75vh;object-fit:contain;border:1px solid var(--line)}
+</style>
+<dialog id="dlg"><div class="dh"><div id="d-head"></div><button class="x" id="d-x" type="button" aria-label="Close">×</button></div><div class="db" id="d-body"></div></dialog>
+
+<style>
+/* ===== Dark navy theme, white accents ===== */
+:root{color-scheme:dark;--bg:#22263a;--ink:#ffffff;--txt:#c7ccdd;--mute:#8b91a8;--acc:#ffffff;--acc2:#2e3450;--soft:#1d2133;--line:#353b57;--panel:#2a2f46}
+body{background:var(--bg);color:var(--ink)}
+.top{background:rgba(34,38,58,.92);border-bottom:1px solid var(--line)}
+.nav a{color:#c7ccdd}.nav a:hover,.nav a.on{color:#fff}.nav a.on::after{background:#fff}
+.lang{background:transparent;color:#fff;border-color:#fff}.lang:hover{background:#fff;color:var(--bg)}
+.btn{background:transparent;color:#fff;border-color:#fff}
+.btn:hover,.btn.p{background:#fff;color:var(--bg)}.btn.p:hover{background:#dfe3ee}
+.dots i{background:#fff!important;opacity:.18}
+.ac{color:#fff;text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:10px}
+.fields span:not(:last-child)::after{color:#fff}
+.soc a,.soc span{background:var(--panel);border-color:var(--line)}.soc svg{stroke:#fff}.soc a:hover{border-color:#fff}
+.band.alt{background:var(--soft)}
+.kick{display:block;color:var(--mute);font-size:15px;margin-bottom:6px}
+.ttl h2::after,.sh h2::after,.show h2::after{content:"";display:block;width:72px;height:4px;background:#fff;margin-top:14px}
+.sset{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:18px;margin:clamp(28px,4vw,44px) 0}
+.sk{background:var(--panel);padding:26px 24px;border:1px solid transparent;transition:border-color .2s,transform .2s}
+.sk:hover{border-color:#fff;transform:translateY(-3px)}
+.sk svg{width:36px;height:36px;stroke:#fff;fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.sk h3{font-size:16.5px;font-weight:600;margin-top:14px}
+.sk p{color:var(--mute);font-size:14.5px;margin:8px 0 0}
+.cloud{border-top:1px solid var(--line);padding-top:28px}
+.cloud span{color:#c7ccdd}.cloud span[style*="font-weight:600"]{color:#fff}.cloud span:hover{color:#fff}
+.ti,.card,.cc{background:var(--panel);border-color:var(--line)}
+.ti{border-inline-start:4px solid #fff}
+.lg{background:#fff;border-color:var(--line)}.lg svg{stroke:var(--bg)}
+.now,.badge.lt{background:#fff;color:var(--bg)}
+.badge{background:#fff;color:var(--bg)}
+ul.pts li::marker{color:#fff}
+.chips span{background:var(--panel);border-color:var(--line);color:#c7ccdd}
+.scr{background:#11131f}
+.base{background:linear-gradient(#8b91a8,#5c627a)}.base::after{background:#4a4f66}
+.gp-info{border-color:var(--line)}.gp-info h4{color:#fff}
+.frame{background:var(--soft);border-color:var(--line)}
+.frame.cv{background:var(--acc2)}.frame.cv svg{stroke:#fff}
+.card:hover{border-color:#fff}
+.tabs{border-color:var(--line)}.tab{color:var(--mute)}.tab[aria-selected=true]{color:#fff;border-bottom-color:#fff}.tab:hover{color:#fff}
+.tagl{color:#c7ccdd}
+.more{background:transparent;color:#fff;border-color:#fff}.more:hover{background:#fff;color:var(--bg)}
+.ver{color:#fff}
+#contact{background:var(--soft)}
+.cc .ic{background:var(--acc2)}.cc .ic svg{stroke:#fff}
+.copy{background:var(--acc2);border-color:var(--line);color:#fff}
+footer{background:#1a1d2d;border-color:var(--line);color:var(--mute)}
+dialog{background:var(--bg);color:#fff}.dh h3{color:#fff}.db p{color:var(--txt)}
+.x{background:var(--panel);border-color:var(--line);color:#fff}
+.zoom{background:var(--soft)}
+.dg figcaption,.meta{color:var(--mute)}
+.rail{position:fixed;inset-inline-end:26px;top:50%;transform:translateY(-50%);z-index:15;display:flex;flex-direction:column;align-items:center}
+.rail a{width:16px;height:16px;border-radius:50%;border:2px solid #fff;display:block;background:transparent;position:relative}
+.rail a+a{margin-top:44px}
+.rail a+a::before{content:"";position:absolute;bottom:100%;left:50%;width:1px;height:44px;background:#fff;opacity:.5;transform:translateX(-50%)}
+.rail a.on{background:#fff}
+@media(max-width:1100px){.rail{display:none}}
+</style>
+<style>
+/* closer to reference */
+.hero{min-height:min(88vh,760px)}
+.hi h1{font-weight:500;font-size:clamp(38px,5.4vw,64px);line-height:1.2;letter-spacing:-.01em}
+.hi h1>span{display:block}.hi h1 span span{display:inline}
+#h-name{text-decoration:none}
+.lead{color:#6b7290;font-size:16px;margin:18px 0 32px;max-width:48ch}
+.btn{border-radius:0;min-height:50px;padding:0 34px;font-size:14.5px}
+.btn.p{background:#fff;color:#22263a;border-color:#fff}
+.kick{font-size:15px;color:#e5e7f0;margin-bottom:4px;font-weight:500}
+.sh{display:block}
+.sh h2,.ttl h2,.show h2{font-size:clamp(32px,4vw,46px);font-weight:700}
+.ttl h2::after,.sh h2::after,.show h2::after{width:80px;height:4px;margin-top:16px}
+.ttl p{display:none}
+.sk{padding:30px 22px}
+.sk h3{font-size:15px}
+.sk p{font-size:13.5px;line-height:1.7}
+.cform{display:grid;gap:22px;max-width:560px}
+.cform input,.cform textarea{width:100%;background:#282d42;border:1px solid transparent;color:#fff;font:inherit;font-size:16px;padding:18px 20px;border-radius:0}
+.cform input::placeholder,.cform textarea::placeholder{color:#4d536e;font-weight:600}
+.cform input:focus,.cform textarea:focus{outline:none;border-color:#fff}
+.fend{display:flex;justify-content:flex-end}
+#h-job{display:none!important}
+.about-p{color:var(--txt);font-size:17px;line-height:1.95;max-width:80ch;margin:0}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+#contact .ct{margin-top:36px}
+</style>
+<nav class="rail" id="rail" aria-label="Sections"></nav>
+<script>
+const KKU_LOGO="img/kku-logo.png",ACAD_LOGO="img/academy-logo.png";
+const DATA={
+ name:{ar:"رندا القحطاني",en:"Randa Alqahtani"},
+ title:{ar:["رندا","القحطاني"],en:["Randa","Alqahtani"]},
+ job:{ar:"مهندسة برمجيات",en:"Software Engineer"},
+ roles:{ar:["هندسة البرمجيات","تطوير البرمجيات","تطوير تطبيقات iOS","ضمان الجودة","اختبار البرمجيات"],
+        en:["Software Engineering","Software Development","iOS Development","Quality Assurance","Software Testing"]},
+ lead:{ar:"أبني حلولًا برمجية متكاملة من الواجهة إلى قاعدة البيانات، وأهتم بجودة البرمجيات واختبارها، مع خبرة عملية في الذكاء الاصطناعي وتطوير تطبيقات iOS.",
+       en:"I build complete software solutions, from interface to database, with a focus on quality and testing, and hands-on experience in AI and iOS development."},
+ now:{ar:"متاحة لفرص العمل",en:"Open to opportunities"},
+ acad:{k:{ar:"متدربة حاليًا",en:"Currently a trainee"},n:{ar:"أكاديمية أبل للمطورين",en:"Apple Developer Academy"},s:{ar:"بالشراكة مع أكاديمية طويق",en:"in partnership with Tuwaiq Academy"}},
+ uni:{k:{ar:"خريجة",en:"Graduate"},deg:{ar:"بكالوريوس علوم الحاسب — مسار هندسة البرمجيات",en:"B.Sc. Computer Science — Software Engineering"},name:{ar:"جامعة الملك خالد · 2022 – 2026",en:"King Khalid University · 2022 – 2026"}},
+ about:{ar:["خريجة علوم الحاسب من جامعة الملك خالد، مسار هندسة البرمجيات، ومتدربة حاليًا في أكاديمية أبل للمطورين، بأساس قوي في تطوير البرمجيات وتصميمها وضمان جودتها واختبارها. أعمل بلغات Python وJava وC++ وSwift وSQL، وأطوّر تطبيقات الويب وiOS وأصمم الأنظمة، ولدي معرفة تطبيقية بالذكاء الاصطناعي.",
+              "شاركت في عدة هاكاثونات وطنية وعالمية، وأبحث عن فرص في هندسة البرمجيات وتطويرها، وضمان الجودة واختبار البرمجيات."],
+        en:["A Computer Science graduate from King Khalid University (Software Engineering track), currently training at the Apple Developer Academy, with a strong foundation in software development, design, quality assurance and testing. I work with Python, Java, C++, Swift and SQL, build web and iOS apps, design systems, and bring applied knowledge of AI.",
+            "I've taken part in several national and global hackathons, and I'm looking for opportunities in Software Engineering, Development, QA and Software Testing."]},
+ exp:[
+  {ic:"apple",logo:"img/academy-logo.png",cur:true,t:{ar:"متدربة — أكاديمية أبل للمطورين، أكاديمية طويق",en:"Trainee — Apple Developer Academy, Tuwaiq Academy"},m:{ar:"حاليًا",en:"Present"},
+   pts:{ar:["تطوير تطبيقات iOS بلغة Swift وإطار SwiftUI.","بناء تطبيق لتتبع التعلّم اليومي بمعمارية MVVM."],en:["Building iOS apps with Swift and SwiftUI.","Built a daily learning tracker app using MVVM."]}},
+  {ic:"brief",t:{ar:"تدريب تعاوني — وزارة الدفاع، إدارة مدينة الملك فيصل العسكرية",en:"Cooperative Training — Ministry of Defense, King Faisal Military City Administration"},m:{ar:"المنطقة الجنوبية",en:"Southern Region, Saudi Arabia"},
+   pts:{ar:["خبرة عملية في سير العمل الإداري ومعالجة المعاملات.","متابعة إجراءات إرسال المعاملات ومعالجتها بين الإدارات.","التعرف على إجراءات طلبات نقاط الوصول التشغيلية وإغلاقها."],
+        en:["Practical exposure to administrative workflows and transaction processing.","Followed how transactions are sent and processed across departments.","Learned the process for operational access-point requests and closures."]}},
+  {ic:"kku",logo:"img/kku-logo.png",t:{ar:"بكالوريوس علوم الحاسب — هندسة البرمجيات",en:"B.Sc. Computer Science — Software Engineering"},m:{ar:"جامعة الملك خالد، كلية علوم الحاسب ونظم المعلومات · 2022 – 2026",en:"King Khalid University, College of Computer Science & IS · 2022 – 2026"},pts:{ar:[],en:[]}}
+ ],
+ grad:{
+  tag:{ar:"مشروع التخرج · الذكاء الاصطناعي وإنترنت الأشياء",en:"Graduation Project · AI & IoT"},
+  title:{ar:"EcoPort: تحسين استهلاك الطاقة في ساحات المطارات",en:"EcoPort: Smart Energy Optimization for Airport Aprons"},
+  desc:{ar:"منصة ذكية تراقب استهلاك الطاقة لمعدات ساحات المطارات، مثل إنارة المدرج ووحدات تكييف الطائرات (PCA) ووحدات الطاقة الأرضية (GPU)، وتحلّله لاكتشاف الهدر والتنبؤ بالاستهلاك وإرسال التنبيهات والتوصيات للمشغّلين. عملت عليه فصلين دراسيين: فصل للدراسة والتصميم وفصل للتنفيذ العملي.",
+        en:"A smart platform that monitors and analyzes the energy use of airport apron equipment, such as runway lighting, Pre-Conditioned Air (PCA) and Ground Power Units (GPU), to detect waste, predict consumption, and send alerts and recommendations to operators. Built over two semesters: study and design, then implementation."},
+  role:{ar:["الواجهة الأمامية بـ HTML وCSS وJavaScript.","الخادم ومحاكاة الأجهزة بـ Python وFlask.","قاعدة بيانات MySQL للمستخدمين والأجهزة والقراءات والتنبيهات.","ربط حساسات إنترنت الأشياء على Raspberry Pi.","نموذج تعلّم آلة للتنبؤ بالاستهلاك، ورسوم بيانية بـ Chart.js."],
+        en:["Frontend with HTML, CSS and JavaScript.","Backend logic and device simulation with Python and Flask.","MySQL database for users, devices, readings and alerts.","IoT sensor integration on a Raspberry Pi.","Machine-learning model to predict consumption; charts with Chart.js."]},
+  done:{ar:["منصة ويب بصلاحيات للمدير والمشغّل.","لوحة تحكم لحالة الأجهزة والاستهلاك والتنبيهات والتوصيات.","نموذج أولي بـ Raspberry Pi يحاكي الإنارة ووحدات PCA وGPU.","قراءات حية تُخزَّن في قاعدة البيانات عبر Python.","تنبؤ بالاستهلاك حسب نوع الجهاز والحرارة والرطوبة ومدة التشغيل، يظهر في اللوحة تلقائيًا."],
+        en:["Web platform with role-based access for Admin and Operator.","Dashboard for device status, consumption, alerts and recommendations.","Raspberry Pi prototype simulating lighting, PCA and GPU units.","Live hardware readings stored in the database with Python.","Consumption prediction by device type, temperature, humidity and run time, auto-updated on the dashboard."]},
+  stack:["Python","Flask","MySQL","JavaScript","Chart.js","Raspberry Pi","Machine Learning","UML"]
+ },
+ projects:[
+  {img:"img/uml-usecase.jpg",tag:{ar:"مشروع التخرج · تحليل وتصميم الأنظمة",en:"Graduation Project · Systems Analysis & Design"},t:{ar:"EcoPort: تحليل النظام وتصميمه",en:"EcoPort: System Analysis & Design"},
+   s:{ar:"مخططات تحليل وتصميم منصة EcoPort: المعمارية، وحالات الاستخدام، والفئات، والتسلسل، وتدفق البيانات، وقاعدة البيانات.",en:"Analysis and design diagrams for the EcoPort platform: architecture, use cases, classes, sequences, data flow and database."},
+   d:{ar:"حللنا نظام EcoPort لتحديد تفاعل المستخدمين والأجهزة وقراءات الحساسات والتنبيهات والتوصيات داخل المنصة، بدورين رئيسيين: المدير والمشغّل. ونمذجنا التحليل بمخططات UML وتدفق البيانات ومخطط الكيانات والعلاقات، مما ساعد على تحديد معمارية النظام وتوضيح انتقال البيانات من الأجهزة إلى لوحة التحكم.",en:"We analysed EcoPort to define how users, devices, sensor readings, alerts and recommendations interact, with two main roles: Admin and Operator. The analysis was modelled with UML, data flow and entity-relationship diagrams, which shaped the system architecture and clarified how data moves from devices to the web dashboard."},
+   pts:{ar:["معمارية النظام: الواجهة، وخادم Python، وقاعدة البيانات، ونماذج التعلم الآلي، والأجهزة.","مخططات UML: حالات الاستخدام، والنشاط، والفئات، والتسلسل، والتعاون، والحالة.","مخططات تدفق البيانات بمستويين.","مخطط الكيانات والعلاقات لقاعدة بيانات MySQL."],en:["System architecture: web GUI, Python backend, database, ML models and devices.","UML diagrams: use case, activity, class, sequence, collaboration and state.","Two-level data flow diagrams.","An entity-relationship diagram for the MySQL database."]},
+   stack:["UML","DFD","ER Diagram","System Design","MySQL"],
+   gal:[{src:"img/uml-arch.jpg",ar:"معمارية النظام",en:"System architecture"},{src:"img/uml-usecase.jpg",ar:"مخطط حالات الاستخدام",en:"Use case diagram"},{src:"img/uml-activity.jpg",ar:"مخطط النشاط",en:"Activity diagram"},{src:"img/uml-class.jpg",ar:"مخطط الفئات",en:"Class diagram"},{src:"img/uml-sequence.jpg",ar:"مخطط التسلسل",en:"Sequence diagram"},{src:"img/uml-collab.jpg",ar:"مخطط التعاون",en:"Collaboration diagram"},{src:"img/uml-state.jpg",ar:"مخطط الحالة",en:"State diagram"},{src:"img/uml-dfd0.jpg",ar:"مخطط تدفق البيانات (المستوى 0)",en:"Data flow diagram (level 0)"},{src:"img/uml-dfd1.jpg",ar:"مخطط تدفق البيانات (المستوى 1)",en:"Data flow diagram (level 1)"},{src:"img/uml-er.jpg",ar:"مخطط الكيانات والعلاقات (ER)",en:"Entity-relationship (ER) diagram"}]},
+  {img:"img/agentx-solution.jpg",tag:{ar:"هاكاثون agentX 2026 · ذكاء اصطناعي",en:"agentX 2026 Hackathon · AI"},t:{ar:"الاكتشاف المبكر لتراجع العلاقة المصرفية",en:"Early Detection of Banking Relationship Decline"},
+   s:{ar:"أداة ذكاء اصطناعي تكشف مبكرًا بدء الشركات في الابتعاد عن البنك، وتفرّق بين التراجع الفعلي والتغير الموسمي.",en:"An AI tool that spots early when corporate clients start drifting away from the bank, and tells real decline apart from seasonal change."},
+   d:{ar:"بعض الشركات تبدأ بسحب تعاملاتها المالية من البنك تدريجيًا وتحويل جزء منها لبنوك أخرى، وقد لا ينتبه البنك إلا بعد خسارة جزء كبير من العميل. بنينا أداة ذكية للاكتشاف المبكر لمؤشرات تراجع العلاقة المصرفية مع عملاء الشركات، تميّز بين التغيرات الطبيعية والموسمية والتراجع الفعلي، وتحلل أسباب التغير وتقيّم مخاطر فقدان العميل، ثم تقدم توصيات تساعد البنك على التدخل في الوقت المناسب. تأهّل الفريق من المرحلة الافتراضية إلى المرحلة الحضورية في مسار القطاع المالي والأعمال.",
+      en:"Some companies gradually pull their financial activity from a bank and move part of it to other banks, and the bank may not notice until it has lost much of the client. We built an AI tool for early detection of declining corporate banking relationships that separates natural and seasonal changes from real decline, analyses the causes, scores the risk of losing the client, and recommends timely interventions. Our team qualified from the virtual stage to the in-person stage in the Financial & Business track."},
+   pts:{ar:["يشرح ولا يكتفي بالتنبيه: يقارن الموسمية والانكماش وتراجع العلاقة بالأدلة المؤيدة والمعارضة.","يتوقف حين لا يكون متأكدًا: «غير حاسم» إجابة مقبولة مع ذكر الأدلة الناقصة.","كل رقم له مصدر: بوابة أدلة تمنع ظهور أي رقم غير موجود في البيانات.","الخصوصية من الأساس: نموذج محلي مفتوح الأوزان يبقي بيانات العملاء داخل البنك.","لمدير العلاقة: قائمة أسبوعية مرتبة حسب الإيراد المعرّض للخطر، وملف تحقق لكل تنبيه مع الاعتماد أو التعديل أو الرفض."],
+        en:["Explains, not just alerts: weighs seasonality, activity contraction and relationship decline with supporting and opposing evidence.","Stops when unsure: \"inconclusive\" is an accepted answer, listing the missing evidence.","Every number has a source: an evidence gate blocks any figure not found in the data.","Privacy by design: a local open-weights model keeps client data inside the bank.","For relationship managers: a weekly list ranked by revenue at risk, and a review file per alert to approve, edit or reject with a reason."]},
+   stack:["AI Agents","LLM (open-weights)","Explainable AI","Risk Scoring","FinTech"],
+   gal:[{src:"img/agentx-solution.jpg",ar:"شريحة الحل",en:"Solution slide"},{src:"img/agentx-case.jpg",ar:"حالة فعلية من محطة العمل",en:"A real case from the workstation"},{src:"img/aw-agentx-virtual.jpg",ar:"شهادة المرحلة الافتراضية",en:"Virtual stage certificate"},{src:"img/aw-agentx.jpg",ar:"شهادة المرحلة الحضورية",en:"In-person stage certificate"}]},
+  {img:"img/app-goal.jpg",tag:{ar:"أكاديمية أبل للمطورين · SwiftUI",en:"Apple Developer Academy · SwiftUI"},t:{ar:"تطبيق لتتبع التعلّم اليومي",en:"Daily Learning Tracker App"},
+   s:{ar:"تطبيق iOS يساعد على الالتزام بهدف تعلّم يومي: تقويم أسبوعي، سلسلة أيام، وتجميد يوم دون كسر السلسلة.",en:"An iOS app for sticking to a daily learning goal: weekly calendar, streaks, and freezing a day without breaking the streak."},
+   d:{ar:"تطبيق iOS يساعد المستخدم على الالتزام بهدف تعلّم يومي: يسجّل أيام التعلّم في تقويم أسبوعي، ويحسب سلسلة الأيام المتتالية، ويتيح «تجميد» يوم دون أن تنقطع السلسلة ضمن عدد محدود، ويقترح تحديد هدف جديد عند عدم الوصول للهدف.",
+      en:"An iOS app that helps users stick to a daily learning goal: it logs learning days on a weekly calendar, tracks the streak, lets users \"freeze\" a day without breaking it (with a limited number of freezes), and prompts a new goal when one is missed."},
+   pts:{ar:["واجهات SwiftUI: الترحيب، النشاط اليومي، تحديد الهدف، وسجل الأنشطة.","معمارية MVVM بطبقات Model وView وViewModel منفصلة.","منطق السلسلة والتجميد وحالات الأيام (تعلّم، تجميد، فائت، اليوم) بألوان مميزة.","امتداد للتقويم لحساب أيام الأسبوع وخلايا الشهر، وطبقة تخزين لحفظ التقدم."],
+        en:["SwiftUI screens: onboarding, daily activity, goal setting and history.","MVVM architecture with separate Model, View and ViewModel layers.","Streak and freeze logic with color-coded day states (learned, frozen, missed, today).","A Calendar extension for week days and month cells, plus a storage layer for progress."]},
+   stack:["Swift","SwiftUI","MVVM","Xcode"],
+   gal:[{src:"img/app-goal.jpg",ar:"شاشة النشاط والهدف",en:"Activity & goal screen"},{src:"img/app-freeze.jpg",ar:"تجميد يوم دون كسر السلسلة",en:"Freezing a day"},{src:"img/app-code.jpg",ar:"بنية المشروع بمعمارية MVVM",en:"MVVM project structure"}]},
+  {img:"img/gas-circuit.jpg",tag:{ar:"إنترنت الأشياء · عمل جماعي",en:"IoT · Team Project"},t:{ar:"نظام كشف تسرب الغاز",en:"Gas Leak Detection System"},
+   s:{ar:"نظام يراقب تركيز الغاز في المكان، ويشغّل ضوء تحذير وجرس إنذار عند تجاوز حد معيّن.",en:"Monitors gas concentration and triggers a warning LED and buzzer alarm when it passes a set threshold."},
+   d:{ar:"نظام لكشف تسرب الغاز باستخدام حساس غاز وآلية تنبيه. يراقب المشروع تركيز الغاز في البيئة المحيطة، وعندما يتجاوز عتبة معيّنة يشغّل ضوء LED تحذيريًا وجرس إنذار لإبلاغ المستخدمين بوجود تسرب.",
+      en:"A gas leak detection system built around a gas sensor and an alert mechanism. It monitors gas concentration in the environment, and when it exceeds a set threshold it switches on a warning LED and a buzzer alarm to alert users to a leak."},
+   pts:{ar:["توصيل حساس الغاز MQ-2 بلوحة ESP32 على لوحة التجارب.","برمجة اللوحة ورفع الإعدادات عبر ESPHome.","عرض قراءة الحساس لحظيًا في لوحة تحكم Home Assistant.","تنبيه فوري بضوء LED وجرس عند تجاوز تركيز الغاز للحد المحدد."],
+        en:["Wired an MQ-2 gas sensor to an ESP32 board on a breadboard.","Programmed and flashed the board with ESPHome.","Displayed live sensor readings on a Home Assistant dashboard.","Instant LED and buzzer alert when gas concentration passes the threshold."]},
+   stack:["ESP32","MQ-2 Sensor","ESPHome","Home Assistant","IoT"],
+   gal:[{src:"img/gas-circuit.jpg",ar:"الدائرة: ESP32 مع حساس الغاز",en:"Circuit: ESP32 with gas sensor"},{src:"img/gas-dashboard.jpg",ar:"قراءة الحساس في Home Assistant",en:"Sensor reading in Home Assistant"},{src:"img/gas-flash.jpg",ar:"برمجة اللوحة عبر ESPHome",en:"Flashing the board with ESPHome"}]},
+  {img:"img/saudia-testcase.jpg",tag:{ar:"اختبار البرمجيات وضمان الجودة",en:"Software Testing & QA"},t:{ar:"خطة اختبار تطبيق الخطوط السعودية",en:"Saudia App: Test Plan & Test Cases"},
+   s:{ar:"خطة اختبار كاملة و15 حالة اختبار موثّقة لتطبيق الخطوط السعودية للجوال. عمل جماعي.",en:"A full test plan and 15 documented test cases for the Saudia mobile app. Team project."},
+   d:{ar:"خطة اختبار كاملة لتطبيق الخطوط السعودية للجوال، تغطي الحجز وتسجيل الوصول وتتبع الرحلات وبرنامج الفرسان والدفع وتبديل اللغة، ثم تصميم حالات الاختبار وتنفيذها يدويًا وتوثيق نتائجها (15 حالة، 105 خطوات). مشروع جماعي في مادة اختبار البرمجيات وضمان الجودة.",
+      en:"A full test plan for the Saudia Airlines mobile app covering booking, check-in, flight status, Alfursan loyalty, payments and language switching, followed by designing, manually executing and documenting test cases (15 cases, 105 steps). A team project for the Software Testing & QA course."},
+   pts:{ar:["النطاق والاستراتيجية وأنواع الاختبار: وظيفي، انحدار، تكامل، واجهات، توافق، وقبول المستخدم.","معايير النجاح والفشل، وشروط الإيقاف والاستئناف، ومعايير الانتقال إلى UAT.","دورة حياة العيوب وتتبعها في Jira ضمن Agile Scrum.","15 حالة اختبار بخطوات ونتائج متوقعة وفعلية."],
+        en:["Scope, strategy and testing types: functional, regression, integration, UI/UX, compatibility and UAT.","Pass/fail criteria, suspension and resumption rules, and UAT release criteria.","Defect life cycle and tracking in Jira within Agile Scrum.","15 test cases with steps, expected and actual results."]},
+   stack:["Test Planning","Manual Testing","Jira","Agile","UAT"],
+   gal:[{src:"img/saudia-testcase.jpg",ar:"حالة اختبار TCID-101",en:"Test case TCID-101"},{src:"img/saudia-summary.jpg",ar:"ملخص الحالات ونتائجها",en:"Test case summary"},{src:"img/saudia-uat.jpg",ar:"معايير الانتقال إلى UAT",en:"UAT release criteria"}]},
+  {img:"img/groc-cpm.jpg",tag:{ar:"إدارة المشاريع البرمجية",en:"Software Project Management"},t:{ar:"تطبيق توصيل البقالة وجدولتها",en:"Grocery Delivery & Scheduling App"},
+   s:{ar:"خطة مشروع كاملة لتطبيق جوال: نموذج الشلال، جدول زمني ومخطط جانت، تحليل المسار الحرج، وإدارة المخاطر.",en:"A full project plan for a mobile app: Waterfall model, schedule and Gantt chart, critical path analysis and risk management."},
+   d:{ar:"خطة إدارة مشروع لتطبيق جوال لتوصيل البقالة وجدولة الطلبات. اعتمد المشروع نموذج الشلال (Waterfall) لوضوح متطلباته وثبات نطاقه، وقُسّم إلى 7 مراحل متتابعة من جمع المتطلبات حتى المراجعة والتوثيق، خلال الفترة من 28 أبريل إلى 19 يونيو 2025.",
+      en:"A project management plan for a grocery delivery and scheduling mobile app. The project followed the Waterfall model given its clear requirements and stable scope, and was split into 7 sequential phases, from requirements gathering to review and documentation, running from 28 April to 19 June 2025."},
+   pts:{ar:["اختيار نموذج الشلال وتبرير مناسبته لطبيعة المشروع.","جدول زمني على 10 أسابيع ومخطط جانت للمهام.","جدول المسار الحرج (CPM) بحساب البداية والنهاية المبكرة والمتأخرة والفائض لكل مهمة.","خط زمني للمراحل السبع بتواريخها، وخطة لإدارة المخاطر."],
+        en:["Chose the Waterfall model and justified its fit for the project.","A 10-week schedule and a Gantt chart of tasks.","A Critical Path (CPM) table with early/late start and finish and slack for each task.","A dated timeline for the seven phases, plus a risk management plan."]},
+   stack:["Waterfall","Gantt Chart","CPM","Risk Management","Scheduling"],
+   gal:[{src:"img/groc-waterfall.jpg",ar:"نموذج الشلال لمراحل التطوير",en:"Waterfall process model"},{src:"img/groc-schedule.jpg",ar:"الجدول الزمني ومخطط جانت",en:"Schedule and Gantt chart"},{src:"img/groc-cpm.jpg",ar:"جدول المسار الحرج والخط الزمني",en:"CPM table and timeline"}]}
+ ],
+ awards:[
+  {b:{ar:"المرحلة الحضورية",en:"In-person Stage"},img:"img/aw-agentx.jpg",t:{ar:"هاكاثون الذكاء الاصطناعي agentX 2026",en:"agentX 2026 AI Hackathon"},m:{ar:"الرياض · مسار القطاع المالي والأعمال · بشراكة وزارة الاتصالات وتقنية المعلومات",en:"Riyadh · Financial & Business track · MCIT strategic partner"},p:{ar:"التأهل من المرحلة الافتراضية إلى المرحلة الحضورية بحل ذكاء اصطناعي للاكتشاف المبكر لتراجع علاقة البنك بعملاء الشركات.",en:"Qualified from the virtual to the in-person stage with an AI solution for early detection of declining corporate banking relationships."}},
+  {b:{ar:"تمثيل الكلية",en:"Representing the College"},img:"img/aw-qubool.jpg",t:{ar:"مؤتمر «قبول» — عرض مشروع التخرج",en:"Qubool Conference — Graduation Project Showcase"},m:{ar:"كلية علوم الحاسب · جامعة الملك خالد · 10–13 ذو القعدة 1447هـ",en:"College of Computer Science · King Khalid University · 10–13 Dhu al-Qadah 1447 AH"},p:{ar:"شهادة شكر وتقدير من عميد الكلية لتمثيل كلية علوم الحاسب بمشروع التخرج EcoPort في مؤتمر «قبول».",en:"Certificate of appreciation from the Dean for representing the College of Computer Science with the EcoPort graduation project at the Qubool conference."}},
+  {b:"Top 10",img:"img/aw-sedrah.jpg",t:{ar:"هاكاثون سدرة — مشروع Eco Mesh",en:"Sedrah Hackathon — Eco Mesh"},m:{ar:"وزارة البيئة والمياه والزراعة · صندوق البيئة · 2025",en:"MEWA · Environment Fund · 2025"},p:{ar:"Eco Mesh: نظام إنترنت أشياء لمراقبة البيانات البيئية بحساسات متصلة ولوحة متابعة، ضمن أفضل 10 فرق.",en:"Eco Mesh: an IoT system for monitoring environmental data with connected sensors and a dashboard; ranked in the top 10."}},
+  {b:"Top 50",img:"img/aw-aviation.jpg",t:{ar:"هاكاثون تحدي الطيران",en:"Aviation Challenge Hackathon"},m:{ar:"الهيئة العامة للطيران المدني · 25–28 يوليو 2025",en:"GACA · 25–28 July 2025"},p:{ar:"نظام بالذكاء الاصطناعي لرفع سلامة المطارات واستدامتها، ضمن أفضل 50 فريقًا على مستوى المملكة. شهادة شكر وتقدير من رئيس الهيئة.",en:"An AI system for airport safety and sustainability; among the top 50 teams nationwide. Certificate of appreciation from the GACA President."}},
+  {b:{ar:"قائدة فريق",en:"Team Leader"},img:"img/aw-geo.jpg",t:{ar:"جيوهاكاثون — مشروع SmartTerra",en:"GeoHackathon — SmartTerra Project"},m:{ar:"الهيئة العامة للمساحة والمعلومات الجيومكانية · السعودية الرقمية · أغسطس 2025",en:"GEOSA · Digital Saudi · August 2025"},p:{ar:"قيادة فريق مشروع SmartTerra، منصة جيومكانية بالذكاء الاصطناعي وإنترنت الأشياء للمدن الذكية، في الهاكاثون الجيومكاني الافتراضي.",en:"Led the SmartTerra team, an AI & IoT geospatial platform for smart cities, in the virtual geospatial hackathon."}},
+  {b:"Galactic Local Collaborator",img:"img/aw-nasa.jpg",t:{ar:"NASA Space Apps Challenge 2025",en:"NASA Space Apps Challenge 2025"},m:{ar:"تحدي ناسا الدولي · 4–5 أكتوبر 2025",en:"NASA International Space Apps Challenge · Oct 4–5, 2025"},p:{ar:"المشاركة في تنظيم أحد أكبر الهاكاثونات العالمية لحل التحديات ببيانات الفضاء وعلوم الأرض.",en:"Helped organize one of the world's largest hackathons using space and Earth-science data."}},
+  {b:{ar:"هاكاثون",en:"Hackathon"},img:"img/aw-ibtekar.jpg",t:{ar:"ابتكاراثون صحة الفضاء",en:"Ibtekarathon (Space Health)"},m:{ar:"عمادة شؤون الطلاب · جامعة الملك خالد · 6–8 أبريل 2025",en:"Deanship of Student Affairs · King Khalid University · 6–8 April 2025"},p:{ar:"حل بالواقع الافتراضي لدعم الصحة النفسية لرواد الفضاء.",en:"A VR solution supporting astronaut mental well-being."}},
+  {b:{ar:"شهادة إنجاز",en:"Achievement"},img:"img/aw-consult.jpg",t:{ar:"بطولة الاستشارات 2025",en:"Consulting Championship 2025"},m:{ar:"بشراكة أرامكو وRoland Berger وDeloitte وEY",en:"With Aramco, Roland Berger, Deloitte and EY"},p:{ar:"المشاركة في بطولة تنافسية لتطوير مهارات الاستشارات وحل المشكلات والعمل الجماعي.",en:"Took part in a competitive championship building consulting, problem-solving and teamwork skills."}}
+ ],
+ certs:[
+  {img:"img/cert-python.jpg",t:"Python Basics",m:{ar:"جامعة ميشيغان · Coursera · ديسمبر 2024",en:"University of Michigan · Coursera · Dec 2024"},p:{ar:"مقرر أساسيات البرمجة بلغة Python، معتمد من جامعة ميشيغان عبر منصة Coursera.",en:"Python programming fundamentals, authorized by the University of Michigan on Coursera."},url:"https://coursera.org/verify/DYS00RO6DSZV"},
+  {img:"img/cert-ai.jpg",t:"Introduction to Modern AI",m:{ar:"Cisco Networking Academy · جامعة الملك خالد · فبراير 2025",en:"Cisco Networking Academy · King Khalid University · Feb 2025"},p:{ar:"مقدمة في مفاهيم الذكاء الاصطناعي الحديث وتطبيقاته، ضمن برنامج أكاديمية سيسكو.",en:"An introduction to modern AI concepts and applications through the Cisco Networking Academy."},url:""},
+  {img:"img/cert-iot.jpg",t:{ar:"ورشة إنترنت الأشياء",en:"Internet of Things Workshop"},m:{ar:"أكاديمية سيسكو · جامعة الملك خالد ووزارة الاتصالات · يوليو 2025",en:"Cisco Academy · KKU & MCIT · July 2025"},p:{ar:"ورشة تدريبية بواقع 15 ساعة ضمن معسكر «اكتشف – ابتكر – غيّر» للتقنيات الناشئة.",en:"A 15-hour workshop in the Explore – Innovate – Disrupt camp for emerging technologies."},url:""},
+  {img:"img/cert-satr.jpg",t:{ar:"مقدمة في المشاريع التقنية",en:"Introduction to Tech Projects"},m:{ar:"منصة سطر · أكاديمية طويق · مارس 2025",en:"Satr Platform · Tuwaiq Academy · Mar 2025"},p:{ar:"دورة في أساسيات إدارة المشاريع التقنية، مستوى مبتدئ.",en:"A beginner course on the basics of managing tech projects."},url:""},
+  {img:"img/cert-datasci.jpg",t:"Data Science Fundamentals",m:{ar:"معهد LEORON · أبها · يوليو 2023",en:"LEORON Institute · Abha · July 2023"},p:{ar:"برنامج تدريبي حضوري بمستوى متوسط في أساسيات علم البيانات.",en:"An in-person, intermediate-level training program in data science fundamentals."},url:""}
+ ],
+ tech:[["Python","devicon-python-plain colored"],["Java","devicon-java-plain colored"],["C++","devicon-cplusplus-plain colored"],["Swift","devicon-swift-plain colored"],["SwiftUI","devicon-swift-plain"],["Xcode","devicon-xcode-plain colored"],["HTML","devicon-html5-plain colored"],["CSS","devicon-css3-plain colored"],["JavaScript","devicon-javascript-plain colored"],["Flask","devicon-flask-original"],["MySQL","devicon-mysql-plain colored"],["Git","devicon-git-plain colored"],["GitHub","devicon-github-original"],["Raspberry Pi","devicon-raspberrypi-plain colored"],["Jira","devicon-jira-plain colored"],["Chart.js","devicon-chartjs-plain colored"]],
+ contact:[
+  {ic:"mail",l:{ar:"البريد الإلكتروني",en:"Email"},v:"randaalmanie@gmail.com",url:"mailto:randaalmanie@gmail.com",copy:true},
+  {ic:"in",l:{ar:"LinkedIn",en:"LinkedIn"},v:"linkedin.com/in/randa-alqahtani",url:"https://www.linkedin.com/in/randa-alqahtani-823b28280"},
+  {ic:"gh",l:{ar:"GitHub",en:"GitHub"},v:"github.com/Randaalmana",url:"https://github.com/Randaalmana"}
+ ]
+};
+
+const UI={
+ ar:{hi:"مرحبًا،",iam:"أنا",job:"مهندسة برمجيات",fields:["هندسة البرمجيات","تطوير البرمجيات","تطوير تطبيقات iOS","ضمان الجودة","اختبار البرمجيات"],contact:"تواصل معي",work:"استعرض أعمالي",skH:["المهارات"," والأدوات"],skP:"اللغات والأطر والأدوات التي استخدمتها في مشاريعي وتدريبي.",exp:"الخبرة والتعليم",grad:"مشروع التخرج",scH:"اطّلع على ما صنعته",scP:"مشاريعي، وإنجازاتي في الهاكاثونات، وشهاداتي.",scB:"عرض الكل",tabs:["المشاريع","الهاكاثونات والتكريم","الشهادات"],ctaH:"تواصل معي",ctaB:"راسلني",prole:"دوري والتقنيات",pdone:"ما أنجزته",details:"التفاصيل",verify:"رابط التحقق ↗",add:"أضيفي الرابط",copy:"نسخ",copied:"تم النسخ",sw:"English",
+  feat:[["مراقبة لحظية للطاقة","لوحة تحكم تعرض استهلاك الأجهزة وحالتها والتنبيهات مباشرة."],["تنبؤ بالاستهلاك","نموذج تعلّم آلة يتوقع الاستهلاك حسب نوع الجهاز والحرارة والرطوبة ومدة التشغيل."],["نموذج أولي حقيقي","Raspberry Pi مع حساسات يحاكي إنارة المدرج ووحدات PCA وGPU."]],
+  nav:{about:"نبذة عني",skills:"المهارات",exp:"الخبرة",grad:"مشروع التخرج",showcase:"أعمالي",contact:"تواصل"}},
+ en:{hi:"Hello,",iam:"I am",job:"Software Engineer",fields:["Software Engineering","Software Development","iOS Development","Quality Assurance","Software Testing"],contact:"Get in touch",work:"View my work",skH:["Skills"," and tools"],skP:"The languages, frameworks and tools I've used across my projects and training.",exp:"Experience & Education",grad:"Graduation Project",scH:"Take a look at what I've built",scP:"My projects, hackathon achievements and certificates.",scB:"See all",tabs:["Projects","Hackathons & Awards","Certificates"],ctaH:"Contact Me",ctaB:"Email me",prole:"My role & stack",pdone:"What I built",details:"Details",verify:"Verify ↗",add:"Link to add",copy:"Copy",copied:"Copied",sw:"العربية",
+  feat:[["Real-time energy monitoring","A dashboard showing device consumption, status and alerts live."],["Consumption prediction","A machine-learning model forecasting use by device type, temperature, humidity and run time."],["A working prototype","A Raspberry Pi with sensors simulating runway lighting, PCA and GPU units."]],
+  nav:{about:"About",skills:"Skills",exp:"Experience",grad:"Graduation Project",showcase:"My Work",contact:"Contact"}}
+};
+const ABOUT={ar:"خريجة بكالوريوس علوم الحاسب، مسار هندسة البرمجيات، من جامعة الملك خالد، ومتدربة حاليًا في أكاديمية أبل للمطورين. أبني حلولًا برمجية متكاملة من الواجهة إلى قاعدة البيانات، وأهتم بجودة البرمجيات واختبارها، ولدي خبرة عملية في الذكاء الاصطناعي وتطوير تطبيقات iOS. شاركت في عدة هاكاثونات وطنية وعالمية، ومثّلت كلية علوم الحاسب بمشروع تخرجي.",en:"A Computer Science graduate (Software Engineering track) from King Khalid University, currently training at the Apple Developer Academy. I build complete software solutions from interface to database, care about software quality and testing, and have hands-on experience in AI and iOS development. I've taken part in several national and global hackathons and represented the College of Computer Science with my graduation project."};
+const KICK={ar:{exp:"مسيرتي",grad:"مشروعي",showcase:"أعمالي",contact:"تواصل"},en:{exp:"Journey",grad:"Capstone",showcase:"Portfolio",contact:"Contact"}};
+const SKILLS=[
+ {i:'<svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M3 8h18M8 21h8M12 18v3"/><path d="m9 12-2 1.5L9 15M15 12l2 1.5-2 1.5"/></svg>',t:{ar:"تطوير الواجهات الأمامية (Front-end)",en:"Front-end Development"},p:{ar:"بناء واجهات ويب متجاوبة بـ HTML وCSS وJavaScript، ولوحات بيانات تفاعلية بـ Chart.js.",en:"Responsive web interfaces with HTML, CSS and JavaScript, and interactive dashboards with Chart.js."}},
+ {i:'<svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="7" rx="1.5"/><rect x="3" y="14" width="18" height="7" rx="1.5"/><path d="M7 6.5h.01M7 17.5h.01M11 6.5h6M11 17.5h6"/></svg>',t:{ar:"تطوير الواجهات الخلفية (Back-end)",en:"Back-end Development"},p:{ar:"بناء الخوادم وواجهات API بـ Python وFlask، وربطها بقواعد البيانات والأجهزة.",en:"Servers and APIs with Python and Flask, connected to databases and devices."}},
+ {i:'<svg viewBox="0 0 24 24"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M11 18h2"/></svg>',t:{ar:"تطوير تطبيقات iOS",en:"iOS App Development"},p:{ar:"تطبيقات بلغة Swift وإطار SwiftUI بمعمارية MVVM في Xcode.",en:"Apps in Swift and SwiftUI with MVVM architecture in Xcode."}},
+ {i:'<svg viewBox="0 0 24 24"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v14c0 1.7 3.6 3 8 3s8-1.3 8-3V5"/><path d="M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"/></svg>',t:{ar:"قواعد البيانات",en:"Databases"},p:{ar:"تصميم قواعد بيانات علائقية بـ MySQL ونمذجتها بمخططات ER.",en:"Relational database design with MySQL, modelled with ER diagrams."}},
+ {i:'<svg viewBox="0 0 24 24"><path d="M9 11l3 3 8-8"/><path d="M20 12v7a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h9"/></svg>',t:{ar:"ضمان الجودة واختبار البرمجيات",en:"QA & Software Testing"},p:{ar:"خطط اختبار وحالات اختبار موثّقة، وتتبع العيوب في Jira.",en:"Test plans, documented test cases and defect tracking in Jira."}},
+ {i:'<svg viewBox="0 0 24 24"><circle cx="6" cy="6" r="2.5"/><circle cx="6" cy="18" r="2.5"/><circle cx="18" cy="9" r="2.5"/><path d="M6 8.5v7M18 11.5c0 3-4 3-9.5 5"/></svg>',t:{ar:"إدارة النسخ والتعاون",en:"Version Control & Teamwork"},p:{ar:"Git وGitHub، والعمل ضمن فرق بمنهجية Agile.",en:"Git and GitHub, working in teams with Agile."}}
+];
+const CLOUD=[["Python",34],["Swift",30],["Java",22],["SwiftUI",20],["SQL",24],["C++",18],["Flask",19],["MySQL",17],["JavaScript",26],["HTML",15],["CSS",15],["Git",17],["GitHub",14],["Xcode",16],["MVVM",18],["Jira",15],["UML",16],["Raspberry Pi",15],["ESP32",13],["Chart.js",14],["Machine Learning",17],["Test Planning",15],["Agile",14],["Home Assistant",12]];
+const ICON={
+ mail:'<svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>',
+ in:'<svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 10v7M8 7v.01M12 17v-4a2 2 0 0 1 4 0v4M12 10v7"/></svg>',
+ gh:'<svg viewBox="0 0 24 24"><path d="M9 19c-4 1.3-4-2-6-2.5M15 21v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12 12 0 0 0-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg>',
+ apple:'<svg viewBox="0 0 24 24"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M11 18h2"/></svg>',
+ brief:'<svg viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2M3 13h18"/></svg>',
+ cap:'<svg viewBox="0 0 24 24"><path d="m2 9 10-5 10 5-10 5z"/><path d="M6 11v5c3 2 9 2 12 0v-5"/></svg>',
+ uml:'<svg viewBox="0 0 24 24"><rect x="3" y="3" width="8" height="6" rx="1"/><rect x="13" y="15" width="8" height="6" rx="1"/><rect x="3" y="15" width="8" height="6" rx="1"/><path d="M7 9v6M11 18h2M7 12h10v3"/></svg>',
+ plan:'<svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="17" rx="2"/><path d="M3 9h18M8 2v4M16 2v4M7 13h4M7 17h8"/></svg>',
+ code:'<svg viewBox="0 0 24 24"><path d="m8 6-6 6 6 6M16 6l6 6-6 6"/></svg>',
+ trophy:'<svg viewBox="0 0 24 24"><path d="M8 21h8M12 17v4M7 4h10v5a5 5 0 0 1-10 0z"/><path d="M17 5h3v2a3 3 0 0 1-3 3M7 5H4v2a3 3 0 0 0 3 3"/></svg>',
+ cert:'<svg viewBox="0 0 24 24"><circle cx="12" cy="9" r="6"/><path d="m9 14-1 8 4-2 4 2-1-8"/></svg>',
+ stack:'<svg viewBox="0 0 24 24"><path d="m12 2 10 5-10 5L2 7z"/><path d="m2 12 10 5 10-5M2 17l10 5 10-5"/></svg>',
+ arrow:'<svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg>'
+};
+{
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const $=id=>document.getElementById(id);
+const tx=(v,L)=>typeof v==="string"?v:(v?v[L]:"");
+const li=a=>a&&a.length?`<ul class="pts">${a.map(x=>`<li>${esc(x)}</li>`).join("")}</ul>`:"";
+const chips=a=>`<div class="chips">${a.map(x=>`<span>${esc(x)}</span>`).join("")}</div>`;
+const dlg=$("dlg");const openD=()=>{try{dlg.showModal()}catch(e){dlg.setAttribute("open","")}};
+let L="ar",tab=0;const secs=["about","skills","exp","grad","showcase","contact"];
+/* dots */
+{const cols=["#0b2a5b","#f97316","#3b82f6"];let seed=7;const rnd=()=>(seed=(seed*16807)%2147483647)/2147483647;let h="";
+ for(let i=0;i<120;i++){const side=i%2;const x=side?rnd()*34:66+rnd()*34;const y=4+rnd()*92;const sz=3+Math.floor(rnd()*7);
+  h+=`<i style="left:${x.toFixed(1)}%;top:${y.toFixed(1)}%;width:${sz}px;height:${sz}px;background:${cols[i%3]};animation-delay:${(rnd()*4).toFixed(2)}s"></i>`}
+ $("dots").innerHTML=h;}
+function panel(){
+ const T=UI[L];let h="";
+ const frame=(src,cap)=>`<button class="frame" type="button" data-img="${esc(src)}" data-cap="${esc(cap)}"><img src="${esc(src)}" alt="" loading="lazy"></button>`;
+ if(tab===0)h=`<div class="cards">${DATA.projects.map((p,k)=>`<article class="card">${p.img?frame(p.img,p.t[L]):`<div class="frame cv"><div>${ICON[p.cv]}</div></div>`}<div class="cb"><h3>${esc(p.t[L])}</h3><p>${esc(p.s[L])}</p><div class="cf"><span class="tagl">${esc(p.tag[L])}</span>${p.d?`<button class="more" type="button" data-p="${k}">${esc(T.details)}</button>`:""}</div></div></article>`).join("")}</div>`;
+ if(tab===1)h=`<div class="cards">${DATA.awards.map(a=>`<article class="card">${a.img?frame(a.img,a.t[L]):""}<div class="cb"><span class="badge${typeof a.b==="string"?"":" lt"}">${esc(tx(a.b,L))}</span><h3>${esc(a.t[L])}</h3><div class="meta">${esc(a.m[L])}</div>${a.p[L]?`<p>${esc(a.p[L])}</p>`:""}</div></article>`).join("")}</div>`;
+ if(tab===2)h=`<div class="cards">${DATA.certs.map(c=>`<article class="card">${frame(c.img,tx(c.t,L))}<div class="cb"><h3>${esc(tx(c.t,L))}</h3><div class="meta">${esc(c.m[L])}</div><p>${esc(c.p[L])}</p>${c.url?`<a class="ver" href="${esc(c.url)}">${esc(T.verify)}</a>`:""}</div></article>`).join("")}</div>`;
+ $("panel").innerHTML=h;
+ $("tabs").querySelectorAll(".tab").forEach((b,i)=>b.setAttribute("aria-selected",i===tab));
+}
+function render(){
+ const T=UI[L];document.documentElement.lang=L;document.documentElement.dir=L==="ar"?"rtl":"ltr";
+ $("lang").textContent=T.sw;
+ $("nav").innerHTML=Object.entries(T.nav).map(([k,v])=>`<a href="#${k}" data-s="${k}">${esc(v)}</a>`).join("");
+ $("h-1").textContent=T.hi;$("h-2").textContent=T.iam;$("h-name").textContent=DATA.name[L];$("h-job").textContent=T.job;document.querySelectorAll("[data-k]").forEach(e=>e.textContent=KICK[L][e.dataset.k]);$("f-name-in").placeholder=$("l-name").textContent=L==="ar"?"اسمك":"Your name";$("f-msg").placeholder=$("l-msg").textContent=L==="ar"?"رسالتك":"Message";$("f-send").textContent=L==="ar"?"ابقَ على تواصل ◀":"Stay Connected ▶";
+ $("fields").innerHTML=T.fields.map(f=>`<span>${esc(f)}</span>`).join("");
+ $("h-lead").textContent=T.fields.join("  ·  ");$("b-contact").textContent=T.contact;$("b-work").textContent=T.work;
+ $("soc").innerHTML=DATA.contact.map(c=>c.url?`<a href="${esc(c.url)}" aria-label="${esc(c.l[L])}">${ICON[c.ic]}</a>`:`<span title="${esc(T.add)}">${ICON[c.ic]}</span>`).join("");
+ $("ab-h").textContent=L==="ar"?"نبذة عني":"About Me";$("ab-p").textContent=ABOUT[L];$("sk-h").textContent=L==="ar"?"مجموعة المهارات":"Skill-Set";$("sk-p").textContent=T.skP;$("sset").innerHTML=SKILLS.map(k=>`<div class="sk">${k.i}<h3>${esc(k.t[L])}</h3><p>${esc(k.p[L])}</p></div>`).join("");$("rail").innerHTML=secs.map(x=>`<a href="#${x}" data-s="${x}" aria-label="${esc((T.nav[x])||x)}"></a>`).join("");
+ $("exp-h").textContent=T.exp;
+ $("exp-b").innerHTML=DATA.exp.map(e=>`<div class="ti"><div class="lg">${e.logo?`<img src="${esc(e.logo)}" alt="">`:ICON[e.ic]}</div><div>${e.cur?`<span class="now">${esc(e.m[L])}</span>`:""}<h3>${esc(e.t[L])}</h3>${e.cur?"":`<div class="meta">${esc(e.m[L])}</div>`}${li(e.pts[L])}</div></div>`).join("");
+ const G=DATA.grad;$("grad-h").textContent=T.grad;$("gp-tag").textContent=G.tag[L];$("gp-title").textContent=G.title[L];$("gp-rep").textContent=L==="ar"?"مثّل كلية علوم الحاسب في مؤتمر «قبول» 1447هـ":"Represented the College of Computer Science at the Qubool Conference (1447 AH)";
+ $("feat").innerHTML=T.feat.map(([h,p])=>`<div><h3>${esc(h)}</h3><p>${esc(p)}</p></div>`).join("");
+ $("gp-info").innerHTML=`<div><p>${esc(G.desc[L])}</p>${chips(G.stack)}</div><div><h4>${esc(T.prole)}</h4>${li(G.role[L])}</div>`;
+ $("gp-gal").innerHTML=[["img/admin.jpg",{ar:"لوحة المدير",en:"Admin dashboard"}],["img/hardware.jpg",{ar:"النموذج الأولي بـ Raspberry Pi",en:"Raspberry Pi prototype"}],["img/dashboard.jpg",{ar:"لوحة المشغّل",en:"Operator dashboard"}]].map(([s,c])=>`<figure style="margin:0"><button class="frame" type="button" data-img="${s}" data-cap="${esc(c[L])}" style="border:1px solid var(--line)"><img src="${s}" alt="" loading="lazy"></button><figcaption class="meta" style="text-align:center;margin-top:8px">${esc(c[L])}</figcaption></figure>`).join("");
+ $("sc-h").textContent=T.scH;
+ $("tabs").innerHTML=T.tabs.map((t,i)=>`<button class="tab" role="tab" type="button" data-i="${i}">${esc(t)}</button>`).join("");
+ panel();
+ $("cta-h").textContent=T.ctaH;
+ $("links").innerHTML=DATA.contact.map(c=>`<div class="cc"><div class="ic">${ICON[c.ic]}</div><div><small>${esc(c.l[L])}</small>${c.url?`<b><a href="${esc(c.url)}" style="text-decoration:none">${esc(c.v)}</a></b>`:`<b class="ph">${esc(T.add)}</b>`}</div>${c.copy?`<button class="copy" type="button" data-v="${esc(c.v)}">${esc(T.copy)}</button>`:""}</div>`).join("");
+ $("f-name").textContent=DATA.name[L];mail();spy();
+}
+function mail(){const n=$("f-name-in").value.trim(),m=$("f-msg").value.trim();$("f-send").href="mailto:randaalmanie@gmail.com?subject="+encodeURIComponent((L==="ar"?"تواصل من الموقع":"Portfolio contact")+(n?" — "+n:""))+"&body="+encodeURIComponent(m)}
+$("f-name-in").addEventListener("input",mail);$("f-msg").addEventListener("input",mail);$("cform").addEventListener("submit",e=>e.preventDefault());
+function openP(k){
+ const p=DATA.projects[k],T=UI[L];
+ $("d-head").innerHTML=`<span class="badge">${esc(p.tag[L])}</span><h3>${esc(p.t[L])}</h3>`;
+ $("d-body").innerHTML=`<p>${esc(p.d[L])}</p><h4 style="margin:14px 0 0;color:var(--acc);font-size:15px">${esc(T.pdone)}</h4>${li(p.pts[L])}${chips(p.stack)}${p.gal?`<div class="dg">${p.gal.map(g=>`<figure><button class="zoom" type="button" data-img="${esc(g.src)}" data-cap="${esc(g[L])}"><img src="${esc(g.src)}" alt="" loading="lazy"></button><figcaption>${esc(g[L])}</figcaption></figure>`).join("")}</div>`:""}`;
+ openD();
+}
+document.addEventListener("click",e=>{
+ const t=e.target.closest(".tab");if(t){tab=+t.dataset.i;panel();return}
+ const f=e.target.closest(".frame[data-img],.zoom");if(f){$("d-head").innerHTML=`<h3>${esc(f.dataset.cap)}</h3>`;$("d-body").innerHTML=`<img class="big" src="${esc(f.dataset.img)}" alt="">`;openD();return}
+ const m=e.target.closest(".more");if(m){openP(+m.dataset.p);return}
+ const c=e.target.closest(".copy");if(c){navigator.clipboard?.writeText(c.dataset.v).then(()=>{c.textContent=UI[L].copied}).catch(()=>{});return}
+});
+$("d-x").addEventListener("click",()=>dlg.close());
+dlg.addEventListener("click",e=>{if(e.target===dlg)dlg.close()});
+$("lang").addEventListener("click",()=>{L=L==="ar"?"en":"ar";render();try{localStorage.setItem("lang",L)}catch(e){}});
+function spy(){let cur="";for(const s of secs){const el=$(s);if(el&&el.getBoundingClientRect().top<140)cur=s}document.querySelectorAll(".nav a").forEach(a=>a.classList.toggle("on",a.dataset.s===cur));document.querySelectorAll(".rail a").forEach(a=>a.classList.toggle("on",a.dataset.s===(cur||"about")))}
+addEventListener("scroll",spy,{passive:true});
+try{L=localStorage.getItem("lang")||(location.hash==="#en"?"en":"ar")}catch(e){}
+render();
+$("y").textContent=new Date().getFullYear();
+}
+</script>
+</body>
+</html>
